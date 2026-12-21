@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="Beyond the Expected — Creative Engineering Journal colophon">
+  <rect x="1" y="1" width="1198" height="94" rx="12" fill="#17191D" stroke="#39363A" stroke-width="1.2"/>
+  <g transform="translate(56,48)" fill="none">
+    <polygon points="0,-16 18,0 0,16 -18,0" fill="#22252A" stroke="#B9B0AC" stroke-opacity="0.62" stroke-width="1"/>
+    <line x1="0" y1="-16" x2="0" y2="16" stroke="#FF9678" stroke-opacity="0.88" stroke-width="0.9" stroke-dasharray="3 2"/>
+    <ellipse cx="0" cy="0" rx="28" ry="10" transform="rotate(-18)" stroke="#B9B0AC" stroke-opacity="0.48" stroke-width="1"/>
+  </g>
+  <text x="108" y="46" font-family="Georgia, 'Times New Roman', Times, serif" font-size="20" font-style="italic" fill="#FFF0E7">“Beyond the Expected.”</text>
+  <text x="108" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#B9B0AC" letter-spacing="1.2">SHRUTI AWASTHI · @BEING4440 · ENGINEER · STRATEGIST · EXPLORER</text>
+  <text x="1144" y="53" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#FF9678" letter-spacing="1.1">FIELD LOG · END</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 136" width="1200" height="136" role="img" aria-label="Chikitsa Pravah — Six-view hospital operations UI (mock data). Associated ML backend is private.">
+  <rect x="1" y="1" width="1198" height="134" rx="12" fill="#FFF7F0" stroke="#EBD5C7" stroke-width="1.3"/>
+  <rect x="1" y="24" width="4" height="88" rx="2" fill="#F27A5B"/>
+  <text x="34" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#655B55" letter-spacing="1.3"><tspan fill="#D96545" font-weight="600"></tspan> </text>
+  <text x="34" y="68" font-family="Georgia, 'Times New Roman', Times, serif" font-size="28" font-weight="600" fill="#302B29">Chikitsa Pravah</text>
+  <text x="34" y="94" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#655B55">Six-view hospital operations UI (mock data). Associated ML backend is private.</text>
+  <text x="34" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#302B29" fill-opacity="0.78">React 19 · TypeScript · Tailwind CSS v4 · Vite · motion</text>
+  <g transform="translate(1046,22)">
+    <rect x='0' y='8' width='120' height='76' rx='8' fill='#FBE5D9' stroke='#EBD5C7'/>
+      <polyline points='14,58 32,58 42,36 54,66 68,26 82,52 94,44 106,44' fill='none' stroke='#F27A5B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+      <circle cx='68' cy='26' r='3.5' fill='#FFF7F0' stroke='#D96545' stroke-width='1.5'/>
+      <line x1='14' y1='70' x2='106' y2='70' stroke='#655B55' stroke-opacity='0.35' stroke-dasharray='2 3'/>
+  </g>
+</svg>

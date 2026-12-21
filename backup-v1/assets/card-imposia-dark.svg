@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 136" width="1200" height="136" role="img" aria-label="Imposia Doc — Deterministic ComputedPlan, duplex mirroring, cut/stack guides &amp; 9 automated test files.">
+  <rect x="1" y="1" width="1198" height="134" rx="12" fill="#17191D" stroke="#39363A" stroke-width="1.3"/>
+  <rect x="1" y="24" width="4" height="88" rx="2" fill="#FF9678"/>
+  <text x="34" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#E87555" letter-spacing="1.3">05 · BROWSER-LOCAL PDF IMPOSITION ENGINE</text>
+  <text x="34" y="68" font-family="Georgia, 'Times New Roman', Times, serif" font-size="28" font-weight="600" fill="#FFF0E7">Imposia Doc</text>
+  <text x="34" y="94" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#B9B0AC">Deterministic ComputedPlan, duplex mirroring, cut/stack guides &amp; 9 automated test files.</text>
+  <text x="34" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#FFF0E7" fill-opacity="0.78">React 19 · TypeScript · pdf-lib · pdfjs-dist · Express · FastAPI</text>
+  <g transform="translate(1046,22)">
+    <rect x='0' y='8' width='120' height='76' rx='8' fill='#22252A' stroke='#39363A'/>
+      <rect x='22' y='19' width='76' height='54' rx='3' fill='#17191D' stroke='#FFF0E7' stroke-opacity='0.58' stroke-width='1.2'/>
+      <line x1='60' y1='19' x2='60' y2='73' stroke='#E87555' stroke-width='1.2' stroke-dasharray='4 3'/>
+      <line x1='22' y1='46' x2='98' y2='46' stroke='#E87555' stroke-width='1.2' stroke-dasharray='4 3'/>
+      <text x='41' y='36' text-anchor='middle' font-family='ui-monospace, monospace' font-size='9' fill='#B9B0AC'>01</text>
+      <text x='79' y='36' text-anchor='middle' font-family='ui-monospace, monospace' font-size='9' fill='#B9B0AC'>02</text>
+      <text x='41' y='63' text-anchor='middle' font-family='ui-monospace, monospace' font-size='9' fill='#B9B0AC'>03</text>
+      <text x='79' y='63' text-anchor='middle' font-family='ui-monospace, monospace' font-size='9' fill='#B9B0AC'>04</text>
+  </g>
+</svg>

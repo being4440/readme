@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 118" width="1200" height="118" role="img" aria-label="05 Imposia Doc — Browser-local PDF imposition studio">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <text x="16" y="88" font-family="Georgia, 'Times New Roman', Times, serif" font-size="86" font-weight="700" fill="#FF9678">05</text>
+    <text x="136" y="56" font-family="Georgia, 'Times New Roman', Times, serif" font-size="44" font-weight="700" fill="#FFF0E7">Imposia Doc</text>
+    <text x="138" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#B9B0AC" letter-spacing="1.4">BROWSER-LOCAL PDF IMPOSITION ENGINE</text>
+    <!-- Unique motif: 4-up A4 imposed sheet with bold dashed cut guides and corner ticks -->
+    <g transform="translate(888,10)" opacity="0.6">
+      <rect x="24" y="6" width="212" height="84" rx="6" fill="#22252A" stroke="#FFF0E7" stroke-width="3.8"/>
+      <line x1="130" y1="2" x2="130" y2="94" stroke="#FF9678" stroke-width="3.2" stroke-dasharray="7 6"/>
+      <line x1="18" y1="48" x2="242" y2="48" stroke="#FF9678" stroke-width="3.2" stroke-dasharray="7 6"/>
+      <text x="77" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#FFF0E7">01</text>
+      <text x="183" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#FFF0E7">02</text>
+      <text x="77" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#B9B0AC">03</text>
+      <text x="183" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#B9B0AC">04</text>
+    </g>
+    <line x1="16" y1="112" x2="1184" y2="112" stroke="#39363A" stroke-width="1.8"/>
+  </g>
+</svg>

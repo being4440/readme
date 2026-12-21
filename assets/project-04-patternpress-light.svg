@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 118" width="1200" height="118" role="img" aria-label="04 PATTERN-PRESS — Client-side origami and craft paper studio">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Asymmetric flip: Origami repeating diamond tile pattern on LEFT -->
+    <g transform="translate(26,12)" opacity="0.6">
+      <polygon points="48,10 86,44 48,78 10,44" fill="none" stroke="#302B29" stroke-width="3.4"/>
+      <polygon points="124,10 162,44 124,78 86,44" fill="#F27A5B" fill-opacity="0.28" stroke="#D96545" stroke-width="3.4"/>
+      <polygon points="200,10 238,44 200,78 162,44" fill="none" stroke="#302B29" stroke-width="3.4"/>
+      <line x1="124" y1="10" x2="124" y2="78" stroke="#302B29" stroke-width="2" stroke-dasharray="5 5"/>
+      <line x1="10" y1="44" x2="238" y2="44" stroke="#F27A5B" stroke-width="2" stroke-dasharray="4 6"/>
+      <text x="256" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#655B55" letter-spacing="1.1">mm · REPEAT</text>
+    </g>
+    <text x="1184" y="88" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="86" font-weight="700" fill="#F27A5B">04</text>
+    <text x="1058" y="56" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="44" font-weight="700" fill="#302B29">PATTERN-PRESS</text>
+    <text x="1056" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#655B55" letter-spacing="1.4">CLIENT-SIDE SVG / PDF PAPER STUDIO</text>
+    <line x1="16" y1="112" x2="1184" y2="112" stroke="#EBD5C7" stroke-width="1.8"/>
+  </g>
+</svg>

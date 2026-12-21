@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Technology Stack — Languages, Systems and Tools">
+  <rect x="1" y="1" width="1198" height="70" rx="10" fill="#FFF7F0" stroke="#EBD5C7" stroke-width="1.2"/>
+  <rect x="14" y="18" width="4" height="36" rx="2" fill="#F27A5B"/>
+  <text x="34" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#655B55" letter-spacing="1.5">SECTION 03 · REPO-VERIFIED LOGO WALL</text>
+  <text x="34" y="55" font-family="Georgia, 'Times New Roman', Times, serif" font-size="22" font-weight="600" fill="#302B29">Technology Stack</text>
+  <g transform="translate(1112,36)" fill="none">
+    <rect x="-24" y="-12" width="16" height="16" rx="3" stroke="#302B29" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="-4" y="-12" width="16" height="16" rx="3" fill="#FBE5D9" stroke="#F27A5B" stroke-width="1"/>
+    <rect x="16" y="-12" width="16" height="16" rx="3" stroke="#655B55" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="-24" y1="12" x2="32" y2="12" stroke="#EBD5C7" stroke-width="1"/>
+  </g>
+</svg>

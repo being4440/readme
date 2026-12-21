@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 118" width="1200" height="118" role="img" aria-label="01 Chikitsa Pravah — SYRUS Hackathon Winner">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left giant numeral and bold title -->
+    <text x="16" y="88" font-family="Georgia, 'Times New Roman', Times, serif" font-size="86" font-weight="700" fill="#F27A5B">01</text>
+    <text x="136" y="56" font-family="Georgia, 'Times New Roman', Times, serif" font-size="44" font-weight="700" fill="#302B29">Chikitsa Pravah</text>
+    <text x="138" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#655B55" letter-spacing="1.4">SYRUS HACKATHON WINNER · FRONTEND PROTOTYPE</text>
+    <!-- Unique motif: Hospital surge pulse and bottleneck flow node -->
+    <g transform="translate(800,14)" opacity="0.6">
+      <line x1="0" y1="54" x2="380" y2="54" stroke="#EBD5C7" stroke-width="2" stroke-dasharray="6 6"/>
+      <polyline points="8,54 78,54 108,16 142,84 182,8 222,68 254,40 288,54 374,54" fill="none" stroke="#302B29" stroke-width="4"/>
+      <circle cx="182" cy="8" r="8" fill="#F27A5B" stroke="#302B29" stroke-width="3"/>
+      <circle cx="288" cy="54" r="6" fill="#FBE5D9" stroke="#D96545" stroke-width="3"/>
+      <text x="200" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#D96545" font-weight="600">PEAK</text>
+    </g>
+    <line x1="16" y1="112" x2="1184" y2="112" stroke="#EBD5C7" stroke-width="1.8"/>
+  </g>
+</svg>

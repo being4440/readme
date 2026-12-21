@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 156" width="1200" height="156" role="img" aria-label="Chess queen geometry illustration — strategy and pattern recognition">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left editorial annotation and giant italic cue -->
+    <text x="20" y="54" font-family="Georgia, 'Times New Roman', Times, serif" font-size="42" font-style="italic" font-weight="600" fill="#302B29">Curiosity, structured.</text>
+    <path d="M 22 72 Q 170 84 360 66" fill="none" stroke="#F27A5B" stroke-width="3.5"/>
+    <text x="22" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#655B55" letter-spacing="1.6">FIG. 01 · STRATEGY &amp; PATTERN LOGIC · d4 → h8</text>
+
+    <!-- Tactical dashed vector arrow spanning open whitespace -->
+    <path d="M 465 102 C 620 40, 740 132, 910 74" opacity="0.6" fill="none" stroke="#F27A5B" stroke-width="3" stroke-dasharray="10 9"/>
+    <polyline points="894,64 914,72 902,90" opacity="0.6" fill="none" stroke="#F27A5B" stroke-width="3.5"/>
+
+    <!-- Bold Hand-Crafted Geometric Chess Queen (right side) -->
+    <g transform="translate(970,12)" opacity="0.6">
+      <!-- Subtle mini board corner behind -->
+      <rect x="118" y="22" width="28" height="28" fill="#FBE5D9"/>
+      <rect x="146" y="50" width="28" height="28" fill="#FBE5D9"/>
+      <rect x="118" y="78" width="28" height="28" fill="#FBE5D9"/>
+      <!-- Queen Crown -->
+      <path d="M 24 88 L 10 34 L 46 64 L 68 18 L 90 64 L 126 34 L 112 88 Z" fill="#FBE5D9" stroke="#302B29" stroke-width="4.5"/>
+      <!-- Base bands -->
+      <rect x="20" y="96" width="96" height="14" rx="5" fill="#302B29"/>
+      <path d="M 12 126 L 124 126" stroke="#302B29" stroke-width="5"/>
+      <!-- Coral finial spheres -->
+      <circle cx="10" cy="26" r="7.5" fill="#F27A5B" stroke="#302B29" stroke-width="3"/>
+      <circle cx="68" cy="12" r="8.5" fill="#F27A5B" stroke="#302B29" stroke-width="3"/>
+      <circle cx="126" cy="26" r="7.5" fill="#F27A5B" stroke="#302B29" stroke-width="3"/>
+      <circle cx="68" cy="70" r="6" fill="#D96545"/>
+    </g>
+  </g>
+</svg>

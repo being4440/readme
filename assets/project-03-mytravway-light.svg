@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 118" width="1200" height="118" role="img" aria-label="03 MyTravWay — Production trek platform and separate TravWay 360 prototype">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <text x="16" y="88" font-family="Georgia, 'Times New Roman', Times, serif" font-size="86" font-weight="700" fill="#F27A5B">03</text>
+    <text x="136" y="56" font-family="Georgia, 'Times New Roman', Times, serif" font-size="44" font-weight="700" fill="#302B29">MyTravWay</text>
+    <text x="138" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#655B55" letter-spacing="1.4">PRODUCTION SITE + SEPARATE 360° PROTOTYPE</text>
+    <!-- Unique motif: Sahyadri peak ridge + 360 equirectangular horizon ring -->
+    <g transform="translate(822,12)" opacity="0.6">
+      <ellipse cx="180" cy="48" rx="142" ry="30" fill="none" stroke="#655B55" stroke-width="2" stroke-dasharray="9 7"/>
+      <path d="M 38 78 L 106 30 L 146 60 L 204 14 L 258 58 L 320 78" fill="none" stroke="#302B29" stroke-width="4.2"/>
+      <path d="M 204 14 L 204 2" stroke="#F27A5B" stroke-width="3"/>
+      <circle cx="204" cy="14" r="7.5" fill="#F27A5B" stroke="#302B29" stroke-width="2.5"/>
+      <text x="316" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#D96545">360°</text>
+    </g>
+    <line x1="16" y1="112" x2="1184" y2="112" stroke="#EBD5C7" stroke-width="1.8"/>
+  </g>
+</svg>

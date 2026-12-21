@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Shruti Awasthi — Engineer, Strategist, Explorer. Beyond the Expected.">
+  <defs>
+    <pattern id="grid-el" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#302B29" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <pattern id="chess-el" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#EBD5C7" fill-opacity="0.55"/>
+      <rect x="12" y="12" width="12" height="12" fill="#EBD5C7" fill-opacity="0.55"/>
+    </pattern>
+    <radialGradient id="glow-sunset-l" cx="82%" cy="28%" r="36%">
+      <stop offset="0%" stop-color="#F27A5B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F27A5B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wash-paper-l" x1="0" y1="1" x2="0.4" y2="0.4">
+      <stop offset="0%" stop-color="#FBE5D9" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FBE5D9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm editorial paper base -->
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="#FFF7F0" stroke="#EBD5C7" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#grid-el)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#glow-sunset-l)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#wash-paper-l)"/>
+
+  <!-- Fine double editorial border -->
+  <rect x="16" y="16" width="1168" height="288" rx="8" fill="none" stroke="#EBD5C7" stroke-width="1"/>
+
+  <!-- Subtle corner registration ticks (scientific notebook) -->
+  <g stroke="#655B55" stroke-opacity="0.38" stroke-width="1">
+    <path d="M 32 42 L 32 32 L 42 32" fill="none"/>
+    <path d="M 1168 42 L 1168 32 L 1158 32" fill="none"/>
+    <path d="M 32 278 L 32 288 L 42 288" fill="none"/>
+    <path d="M 1168 278 L 1168 288 L 1158 288" fill="none"/>
+  </g>
+
+  <!-- Chess coordinate geometry (bottom-right) -->
+  <g opacity="0.9">
+    <rect x="1048" y="196" width="96" height="96" fill="url(#chess-el)" stroke="#EBD5C7" stroke-width="1"/>
+    <polyline points="1084,256 1084,232 1060,232" fill="none" stroke="#D96545" stroke-width="1.6" stroke-dasharray="3 3"/>
+    <circle cx="1084" cy="256" r="3" fill="#302B29"/>
+    <circle cx="1060" cy="232" r="3.2" fill="#FFF7F0" stroke="#D96545" stroke-width="1.5"/>
+    <text x="1048" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#655B55" letter-spacing="1.2">e4 · f6 · g5</text>
+  </g>
+
+  <!-- Minimal orbital diagram -->
+  <g transform="translate(940,146)" fill="none">
+    <circle cx="0" cy="0" r="88" stroke="#EBD5C7" stroke-width="1" stroke-dasharray="3 5"/>
+    <ellipse cx="0" cy="0" rx="116" ry="42" transform="rotate(-19)" stroke="#302B29" stroke-opacity="0.34" stroke-width="1.2"/>
+    <ellipse cx="0" cy="0" rx="84" ry="28" transform="rotate(24)" stroke="#F27A5B" stroke-opacity="0.88" stroke-width="1.35"/>
+    <line x1="-130" y1="0" x2="130" y2="0" stroke="#302B29" stroke-opacity="0.1" stroke-width="0.8"/>
+    <line x1="0" y1="-100" x2="0" y2="100" stroke="#302B29" stroke-opacity="0.1" stroke-width="0.8"/>
+    <!-- Central body -->
+    <circle cx="0" cy="0" r="14" fill="#FBE5D9" stroke="#302B29" stroke-opacity="0.55" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="3.2" fill="#D96545"/>
+    <!-- Orbital nodes -->
+    <circle cx="88" cy="-35" r="5.2" fill="#F27A5B" stroke="#FFF7F0" stroke-width="1.4"/>
+    <circle cx="-67" cy="24" r="3.4" fill="#302B29"/>
+    <circle cx="62" cy="18" r="3.2" fill="#FFF7F0" stroke="#302B29" stroke-width="1.2"/>
+    <!-- Hand-drawn annotation leader -->
+    <path d="M 94 -41 Q 112 -64 134 -64 L 182 -64" stroke="#655B55" stroke-opacity="0.5" stroke-width="0.95"/>
+    <text x="128" y="-70" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#655B55" letter-spacing="0.8">LEO · i = 24°</text>
+  </g>
+
+  <!-- Origami crease fold diagram -->
+  <g transform="translate(756,54)" fill="none">
+    <polygon points="0,34 46,0 92,34 46,72" fill="#FBE5D9" fill-opacity="0.72" stroke="#302B29" stroke-opacity="0.4" stroke-width="1.1"/>
+    <line x1="46" y1="0" x2="46" y2="72" stroke="#D96545" stroke-opacity="0.85" stroke-width="1.1" stroke-dasharray="5 3"/>
+    <line x1="0" y1="34" x2="92" y2="34" stroke="#302B29" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="2 3"/>
+    <line x1="46" y1="0" x2="23" y2="53" stroke="#302B29" stroke-opacity="0.18" stroke-width="0.8"/>
+    <line x1="46" y1="0" x2="69" y2="53" stroke="#302B29" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="10" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#655B55" letter-spacing="0.8">crease · fig. 01</text>
+  </g>
+
+  <!-- Header journal index line -->
+  <text x="64" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#655B55" letter-spacing="1.8">EMBER &amp; ORBIT · @BEING4440 · MUMBAI</text>
+  <line x1="64" y1="78" x2="206" y2="78" stroke="#F27A5B" stroke-width="1.8"/>
+  <line x1="212" y1="78" x2="365" y2="78" stroke="#EBD5C7" stroke-width="1"/>
+
+  <!-- Primary display name (main text, high contrast) -->
+  <text x="64" y="150" font-family="Georgia, 'Times New Roman', Times, serif" font-size="56" font-weight="600" fill="#302B29" letter-spacing="-0.4">Shruti Awasthi</text>
+
+  <!-- Identity triad -->
+  <text x="66" y="192" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#302B29" letter-spacing="2.2">Engineer  <tspan fill="#D96545">·</tspan>  Strategist  <tspan fill="#D96545">·</tspan>  Explorer</text>
+
+  <!-- Tagline with subtle hand-drawn underline curve -->
+  <text x="66" y="236" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-style="italic" fill="#655B55">“Beyond the Expected.”</text>
+  <path d="M 68 245 Q 168 250 282 243" fill="none" stroke="#F27A5B" stroke-opacity="0.72" stroke-width="1.35" stroke-linecap="round"/>
+
+  <!-- Quiet metadata -->
+  <text x="66" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#655B55" letter-spacing="0.8">B.Tech IT · VESIT · She/Her · Creative Engineering Journal</text>
+</svg>

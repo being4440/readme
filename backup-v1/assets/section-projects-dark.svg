@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Selected Projects — Field Log 01 to 06">
+  <rect x="1" y="1" width="1198" height="70" rx="10" fill="#17191D" stroke="#39363A" stroke-width="1.2"/>
+  <rect x="14" y="18" width="4" height="36" rx="2" fill="#FF9678"/>
+  <text x="34" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#B9B0AC" letter-spacing="1.5">SECTION 02 · SELECTED ENGINEERING WORK</text>
+  <text x="34" y="55" font-family="Georgia, 'Times New Roman', Times, serif" font-size="22" font-weight="600" fill="#FFF0E7">Selected Projects — Field Log 01 to 06</text>
+  <g transform="translate(1112,36)" fill="none">
+    <ellipse cx="0" cy="0" rx="28" ry="10" transform="rotate(-14)" stroke="#B9B0AC" stroke-opacity="0.52" stroke-width="1"/>
+    <circle cx="0" cy="0" r="3" fill="#22252A" stroke="#FFF0E7" stroke-width="1"/>
+    <circle cx="24" cy="-6" r="2.4" fill="#FF9678"/>
+  </g>
+</svg>
